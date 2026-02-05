@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#clear {
+    background-color: greenyellow;
+    border: none;
+    border-radius: 15px;
+    width: 300px;
+    height: 50px;
+}
+
+#fail {
+    background-color: darkred;
+    border: none;
+    border-radius: 15px;
+    width: 300px;
+    height: 50px;
+}
+
+#clear:active {
+    filter: brightness(1.5);
+}
+
+#fail:active {
+    filter: brightness(1.5);
+}
+
+#message-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 220px;
+    z-index: 1000;
+}
+
+.message {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    opacity: 1;
+    transition: opacity 0.5s, transform 0.3s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.message.success { background-color: #4CAF50; }
+.message.fail { background-color: #f436cb; }

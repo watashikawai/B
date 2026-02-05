@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.OTPbox {
+    border: 1px solid black;
+    height: 70%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.numberwrap {
+    display: flex;
+    width: 90%;
+    justify-content: space-around;
+}
+
+.numberwrap input {
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 25px;
+}
+
+#submitBtn {
+    width: 70%;
+    height: 50px;
+    border-radius: 15px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    background-color: black; /* 기본 상태 */
+    transition: background-color 0.3s;
+}
+
+/* 활성화 상태 */
+#submitBtn.active {
+    background-color: blueviolet;
+}
+
+/* 비활성 상태 */
+#submitBtn:disabled {
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* disabled 아닐 때만 눌림 효과 */
+#submitBtn:not(:disabled):active {
+    filter: brightness(1.5);
+}

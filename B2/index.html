@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>To-Do 리스트</h1>
+
+
+    <form class="add" id="todoForm">
+      <input id="todoInput" type="text" placeholder="할 일을 입력하세요" autocomplete="off" />
+      <button type="submit">추가</button>
+    </form>
+
+
+    <ul class="list" id="todoList">
+      <li class="item">
+        <span>간단한 할일 1</span>
+        <button class="del" type="button">삭제</button>
+      </li>
+      <li class="item">
+        <span>예제 화면 입니다.</span>
+        <button class="del" type="button">삭제</button>
+      </li>
+    </ul>
+  </main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
